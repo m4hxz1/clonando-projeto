@@ -10,8 +10,13 @@
 }
 
 p {
+  color: black; /*aqui foi adicionado cor*/
   display: block;
   width: 400px;
   margin: 50px auto;
   font: 30px Monaco,"Courier New","DejaVu Sans Mono","Bitstream Vera Sans Mono",monospace;
 }
+
+body{
+  background-color: rgb(250, 220, 182);
+} /*aqui foi adicionado cor de fundo*/
